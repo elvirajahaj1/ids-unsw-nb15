@@ -1,38 +1,3 @@
-"""
-UNSW-NB15 — IDS Pipeline (5 Classes, 4 Models)
-================================================
-Final version for the paper. Drops the 1D-CNN (failed on tabular data).
-
-Models:
-  1. XGBoost
-  2. LightGBM
-  3. Random Forest
-  4. Deep MLP
-
-Place this in the same folder as:
-    UNSW_NB15_training-set.csv
-    UNSW_NB15_testing-set.csv
-
-Install deps (one time):
-    pip install scikit-learn xgboost lightgbm imbalanced-learn tensorflow \
-                pandas numpy matplotlib seaborn
-
-Run:
-    python testnds3.py
-
-Outputs:
-    - Printed metrics (paste this back to me)
-    - figures/fig1_class_distribution.png
-    - figures/fig2_confusion_matrices.png
-    - figures/fig3_perclass_recall.png
-    - figures/fig4_perclass_f1.png      (NEW — useful for the paper)
-    - figures/fig5_overall_metrics.png
-    - figures/fig6_feature_importance.png
-    - figures/fig7_nn_training.png
-    - figures/fig8_model_ranking.png
-
-Runtime: ~2 min on CPU.
-"""
 
 import os, time, warnings
 import numpy as np
