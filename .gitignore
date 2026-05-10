@@ -4,7 +4,6 @@ __pycache__/
 .DS_Store
 UNSW_NB15_training-set.csv
 UNSW_NB15_testing-set.csv
-figures/
 KDDTest+.txt
 KDDTrain+.txt
 *.csv
